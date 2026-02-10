@@ -1,0 +1,34 @@
+manifest:
+  version: "0.13"
+
+  projects:
+
+    - name: cmsis
+      url: https://github.com/zephyrproject-rtos/cmsis
+      revision: main
+      path: modules/hal/cmsis
+
+    - name: hal_stm32
+      url: https://github.com/zephyrproject-rtos/hal_stm32
+      revision: main
+      path: modules/hal/stm32
+
+    - name: tinycrypt
+      url: https://github.com/zephyrproject-rtos/tinycrypt
+      revision: main
+      path: modules/crypto/tinycrypt
+
+    - name: mbedtls
+      url: https://github.com/zephyrproject-rtos/mbedtls
+      revision: main
+      path: modules/lib/mbedtls
+
+    - name: littlefs
+      url: https://github.com/zephyrproject-rtos/littlefs
+      revision: main
+      path: modules/fs/littlefs
+
+  self:
+    path: zephyr
+    west-commands: scripts/west-commands.yml
+    import: submanifests

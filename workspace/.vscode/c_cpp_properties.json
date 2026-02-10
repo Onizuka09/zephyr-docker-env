@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "Zephyr Dev Container",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/opt/toolchains/zephyr/**",
+                "/opt/toolchains/zephyr/include"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/**",
+                    "/opt/toolchains/zephyr/**"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            },
+            "cStandard": "c11",
+            "cppStandard": "c++11",
+            "intelliSenseMode": "linux-clang-arm"
+        }
+    ],
+    "version": 4
+}

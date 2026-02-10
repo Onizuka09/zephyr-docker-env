@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  zephyr:
+    image: env-zephyr-stm32
+    container_name: zephyr_dev
+    privileged: true
+    devices:
+      - "/dev/bus/usb:/dev/bus/usb"
+      - "/dev/ttyACM0:/dev/ttyACM0"
+    ports:
+      - "3333:3333"
+      - "2222:22"
+      - "8800:8800"
+    volumes:
+      - ./workspace:/workspace
+    working_dir: /workspace
+    entrypoint: /bin/bash
+    stdin_open: true   # same as -it
+    tty: true          # same as -it
+    restart: "no"
+
